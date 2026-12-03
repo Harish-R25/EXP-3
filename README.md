@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: Harish R** | | **Reg. No.: 26004102** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:19.11.2026** | | **Batch / Section:26ODJ121** | |
 
 ---
 
