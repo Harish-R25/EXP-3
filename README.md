@@ -77,7 +77,7 @@ To control the status of the given lamp by using two-way switches.
 Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
 
 ### A. Direct connection – simulation
-<img width="1580" height="847" alt="Screenshot 2026-11-18 151842" src="https://github.com/user-attachments/assets/09ebfb08-165e-468f-97e4-7b06db99b9af" />
+<img width="751" height="487" alt="image" src="https://github.com/user-attachments/assets/901f36d8-c2a0-4c3e-bcbd-17497b688c2f" />
 
 
 **Figure 3:** Proteus simulation – direct connection
